@@ -6,8 +6,8 @@ A small web tool that audits any URL and returns a JSON report covering HTTP sta
 
 ## Live Demo
 
-- Live URL: `<PASTE_YOUR_RENDER_OR_RAILWAY_URL_HERE>`
-- GitHub repo: `<PASTE_YOUR_GITHUB_REPO_URL_HERE>`
+- Live URL: https://page-pulse-xi-blush.vercel.app/
+- GitHub repo: https://github.com/alokkgupta28/Page-Pulse
 
 ## Setup
 
